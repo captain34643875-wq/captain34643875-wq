@@ -1,24 +1,27 @@
-# 👋 안녕하세요! 저는 captain34643875-wq입니다.
-
-## 🧑‍🎓 소개
-저는 코딩을 배우는 학생입니다.  
-현재는 **파이썬**을 사용하고 있지만, 앞으로 **다양한 프로그래밍 언어**도 배울 계획이에요.
-
-## 💡 관심 분야
-- 웹 개발
-- 게임 개발
-
-## 🌱 성장하는 개발자
-아직 코딩 초보이지만,  
-새로운 기술을 배우고 성장하는 과정을 즐깁니다.  
-곧 더 멋진 프로젝트들도 보여드릴 수 있도록 노력하겠습니다!
-
-## 🛠️ 사용 기술
-- Python (기초)
-- 앞으로 더 많은 언어와 기술을 배우고 싶어요!
-
-## 📫 연락
-아직 연결할 SNS나 웹사이트는 없지만,  
-궁금한 점이나 응원의 메시지는 언제든 환영합니다!
-
----
+<div align= "center">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:cd313a,100:0147a0&height=120&text=Hello,%20World!&animation=fadeIn&fontColor=ffffff&fontSize=50" />
+    </div>
+    <div style="text-align: left;"> 
+    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> My name is Captain. and I'm a student, from south Korea. </h2>  
+    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #c9d1d9;"> <li> 📚 I'm currently learning entry, python, and c.</li><li> 🎯 Goals: become best programmer.</li><li> 🎲 Fun fact: Nothing lol </div> 
+    </div>
+    <div style="text-align: left;">
+    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🛠️ Tech Stacks </h2> <br> 
+    <div style="margin: ; text-align: left;" "text-align: left;"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white">
+          <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white">
+          <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=Github&logoColor=white">
+          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white">
+          </div>
+    </div>
+    <div style="text-align: left;">
+    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🧑‍💻 Contact me </h2> <br> 
+    <div style="text-align: left;"> <a href=mailto:captain34643875@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:captain34643875@gmail.com"> </a>
+          </div>  <br> 
+    <div style="text-align: left;">  </div> 
+    </div>
+    <div style="text-align: left;"> 
+    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🏅 Stats </h2> <div style="text-align: left;"> <img src="https://github-readme-stats.vercel.app/api?username=captain34643875-wq&bg_color=60,cd313a,0047a0&title_color=000000&text_color=000000"
+         /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=captain34643875-wq&layout=compact&bg_color=60,cd313a,0047a0&title_color=000000&text_color=000000"
+           /> </div> 
+    </div>
+    
